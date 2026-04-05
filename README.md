@@ -100,7 +100,6 @@ I care deeply about **clean architecture**, **microservices**, and engineering b
 
 ## ⚡ Fun Facts
 
-- 🥋 Brazilian Jiu Jitsu practitioner
 - 🏔️ Trekking enthusiast
 - 💃 Latin American dancing
 - 🍳 Passionate about cooking
